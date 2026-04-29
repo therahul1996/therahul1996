@@ -1,40 +1,39 @@
-# Hi there, I'm Rahul 👋
-### Full Stack Developer || React Developer || Web3 Enthusiast
+# Hi, I'm Rahul 👋
 
-Full stack developer with **6+ years** of experience delivering high-quality projects from concept to deployment.  
-Expert in **Next.js**, **React.js**, **Node.js**, **Express.js**, **PostgreSQL**, and **MongoDB**.  
-Hands-on with **Web3** integrations and **Solidity** smart contracts.  
-Skilled at leading teams, writing clean code, and building scalable, user-friendly applications.
+### Full Stack Developer · Senior Frontend Developer
+
+I'm a full stack developer with 6+ years of experience. I've worked on everything from SaaS platforms and AI products to crypto apps and trading platforms. I enjoy building things end to end — from the database to the final UI — and I care a lot about writing clean, maintainable code.
 
 ---
 
-## 💼 Experience
+## 🛠 What I Work With
 
-- **Full Stack Development && Frontend**
-  - React.js, Redux, Context API
-  - Node.js, Express.js, PostgreSQL, MongoDB
-  - Web3.js, Ethers.js, Solidity
-
-- **Web Design**
-  - HTML, CSS, JavaScript
-  - React, Next Js, Angular
-
----
-
-## 🛠 Skills
-
-**Frontend**: HTML, CSS, JavaScript, SASS/LESS, TailwindCSS, Bootstrap, Material-UI
-**Backend**: Node.js, Express.js  
-**Databases**: PostgreSQL, MongoDB  
-**Blockchain**: Solidity, Web3.js, Ethers.js  
-**Tools**: Git, GitHub, VS Code, Postman,Antigravity  
+**Frontend:** React, Next.js, Angular, React Native, TypeScript, JavaScript, HTML, CSS/SCSS  
+**Styling:** Tailwind CSS, Material UI, Framer Motion, Bootstrap  
+**State Management:** Redux Toolkit, Zustand, NgRx  
+**Backend:** Node.js, Express, NestJS, REST, GraphQL  
+**Databases:** PostgreSQL, MongoDB, Redis, Firebase  
+**Blockchain:** Web3.js, Ethers.js, Solidity  
+**DevOps & Tools:** Docker, AWS, Vercel, GitHub Actions, Git, Jira  
+**Testing:** Jest, React Testing Library  
 
 ---
 
-## 📫 Contact Me
+## 📜 Certifications
 
-- **Email**: rs9097737511@gmail.com  
-- **LinkedIn**: [LinkedIn Profile](https://www.linkedin.com/in/rahul-sahu-8b5975178/)  
-- **Portfolio**: [Portfolio Website](https://rahul-kumar-sahu-portfolio.vercel.app/profile)  
+- Certified as a Senior Frontend Developer — *micro1, 2026*
+- React — The Complete Guide — *Udemy, 2023*
+- React Native Expo — *Udemy, 2023*
+- Docker: Basics to Advanced — *Udemy, 2023*
+- JavaScript Algorithms & Data Structures — *freeCodeCamp, 2023*
+- Responsive Web Design — *freeCodeCamp, 2023*
+- Prompt Design in Vertex AI — *Google Cloud, 2023*
 
 ---
+
+## 📫 Let's Connect
+
+- **Email:** [rs9097737511@gmail.com](mailto:rs9097737511@gmail.com)
+- **LinkedIn:** [linkedin.com/in/rahul-sahu-8b5975178](https://www.linkedin.com/in/rahul-sahu-8b5975178/)
+- **GitHub:** [github.com/therahul1996](https://github.com/therahul1996)
+- **Portfolio:** [rahul-kumar-sahu-portfolio.vercel.app](https://rahul-kumar-sahu-portfolio.vercel.app/profile)
