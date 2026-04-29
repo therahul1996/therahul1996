@@ -22,6 +22,7 @@ I'm a full stack developer with 6+ years of experience. I've worked on everythin
 ## 📜 Certifications
 
 - Certified as a Senior Frontend Developer — *micro1, 2026*
+- Python Programming Complete Beginners — *Udemy, 2025*
 - React — The Complete Guide — *Udemy, 2023*
 - React Native Expo — *Udemy, 2023*
 - Docker: Basics to Advanced — *Udemy, 2023*
